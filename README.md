@@ -23,6 +23,7 @@ Once the session reloads, the skill triggers automatically on magnetic design ta
 ```
 SKILL.md                                   # router: hard rules, workflow, deliverable format
 references/
+  engineering-experience.md                # V2: field-proven selection rules by duty case
   core-selection.md                        # material & core form selection, substitution rules
   flatwire-inductor.md                     # flat-wire / high-current PFC inductor design
   planar-transformer.md                    # planar transformer, PCB winding, volt-second, insulation
