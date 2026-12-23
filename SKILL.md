@@ -21,7 +21,8 @@ description: 电力磁性元件工程设计与校核。用于扁平线电感、P
 | 步骤 | 动作 | 加载文档 / 脚本 |
 |---|---|---|
 | 1 | 锁定工况与约束，识别磁件类型 | 本文件「工况清单」 |
-| 2 | 选磁芯材料与形态（铁氧体/非晶/纳米晶/合金粉芯；EE/EI/ER/RM/平面/环形/C 型） | `references/core-selection.md` |
+| 1b | **按实战经验把初选范围收窄到 1~2 个可行方向**（遇冲突以计算和实测为准） | `references/engineering-experience.md` |
+| 2 | 选磁芯材料与形态（铁氧体/非晶/纳米晶/合金粉芯；EE/EI/ER/RM/平面/环形/C 型） | `references/core-selection.md`、`references/engineering-experience.md` |
 | 3 | AP 法初选磁芯尺寸 | `scripts/core_ap_estimate.py` |
 | 4 | 算匝数、气隙、窗口、DCR、Bmax 与饱和裕度 | `references/flatwire-inductor.md`、`scripts/inductor_sizing.py` |
 | 5 | 平面变压器专项：伏秒积、匝比、PCB 绕组、漏感与绝缘 | `references/planar-transformer.md`、`scripts/planar_transformer_sizing.py` |
